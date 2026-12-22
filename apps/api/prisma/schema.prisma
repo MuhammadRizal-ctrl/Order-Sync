@@ -1,0 +1,225 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  admin
+  operator
+  viewer
+}
+
+enum Channel {
+  shopee
+  tiktok
+}
+
+enum MarketplaceStatus {
+  UNPAID
+  READY_TO_SHIP
+  SHIPPED
+  COMPLETED
+  CANCELLED
+  RETURNED
+  INVALID
+}
+
+enum FulfillmentStatus {
+  NONE
+  WAITING_STOCK
+  ALLOCATED
+  CONSUMED
+  RELEASED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  role         Role
+  createdAt    DateTime @default(now())
+}
+
+model Warehouse {
+  id       String @id @default(cuid())
+  code     String @unique
+  name     String
+  priority Int
+  lots     Lot[]
+}
+
+model Product {
+  id         String             @id @default(cuid())
+  sku        String             @unique
+  name       String
+  lots       Lot[]
+  components ListingComponent[]
+}
+
+model Listing {
+  id         String             @id @default(cuid())
+  listingSku String             @unique
+  name       String
+  components ListingComponent[]
+}
+
+model ListingComponent {
+  id        String  @id @default(cuid())
+  listingId String
+  productId String
+  qty       Int
+  listing   Listing @relation(fields: [listingId], references: [id])
+  product   Product @relation(fields: [productId], references: [id])
+
+  @@unique([listingId, productId])
+}
+
+model Lot {
+  id            String             @id @default(cuid())
+  lotCode       String             @unique
+  warehouseId   String
+  productId     String
+  expiryDate    DateTime           @db.Date
+  unitCost      Int
+  initialOnHand Int
+  onHand        Int
+  reserved      Int
+  warehouse     Warehouse          @relation(fields: [warehouseId], references: [id])
+  product       Product            @relation(fields: [productId], references: [id])
+  reservations  StockReservation[]
+
+  @@index([productId, expiryDate])
+}
+
+model Order {
+  id                   String             @id @default(cuid())
+  channel              Channel
+  externalId           String
+  buyerName            String
+  marketplaceStatus    MarketplaceStatus
+  fulfillmentStatus    FulfillmentStatus
+  currency             String             @default("IDR")
+  marketplaceTotal     Int
+  itemsTotal           Int
+  hpp                  Int                @default(0)
+  revenue              Int                @default(0)
+  profit               Int                @default(0)
+  orderedAt            DateTime
+  marketplaceUpdatedAt DateTime
+  stockNeededAt        DateTime?
+  lastAppliedAt        DateTime?
+  invalidReason        String?
+  items                OrderItem[]
+  events               OrderEvent[]
+  issues               Issue[]
+  reservations         StockReservation[]
+
+  @@unique([channel, externalId])
+  @@index([marketplaceStatus, fulfillmentStatus])
+}
+
+model OrderItem {
+  id                 String               @id @default(cuid())
+  orderId            String
+  listingSku         String
+  listingName        String
+  qtyOrdered         Int
+  qtyCancelled       Int                  @default(0)
+  qtyReturnedGood    Int                  @default(0)
+  qtyReturnedDamaged Int                  @default(0)
+  unitPrice          Int
+  components         OrderItemComponent[]
+  order              Order                @relation(fields: [orderId], references: [id], onDelete: Cascade)
+}
+
+model OrderItemComponent {
+  id            String    @id @default(cuid())
+  orderItemId   String
+  productSku    String
+  qtyPerListing Int
+  orderItem     OrderItem @relation(fields: [orderItemId], references: [id], onDelete: Cascade)
+}
+
+model StockReservation {
+  id         String @id @default(cuid())
+  orderId    String
+  lotId      String
+  productSku String
+  qty        Int
+  unitCost   Int
+  status     String
+  order      Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  lot        Lot    @relation(fields: [lotId], references: [id])
+}
+
+model StockMovement {
+  id            String   @id @default(cuid())
+  lotCode       String
+  orderId       String?
+  type          String
+  qty           Int
+  onHandAfter   Int
+  reservedAfter Int
+  reason        String
+  occurredAt    DateTime
+  createdAt     DateTime @default(now())
+}
+
+model OrderEvent {
+  id         String   @id @default(cuid())
+  orderId    String
+  type       String
+  message    String
+  payload    Json?
+  occurredAt DateTime
+  createdAt  DateTime @default(now())
+  order      Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([orderId, occurredAt])
+}
+
+model InboundEvent {
+  id              String    @id @default(cuid())
+  channel         Channel
+  source          String
+  eventKey        String
+  orderExternalId String?
+  payload         Json
+  signatureValid  Boolean?
+  accepted        Boolean
+  rejectReason    String?
+  occurredAt      DateTime?
+  receivedAt      DateTime  @default(now())
+
+  @@unique([channel, eventKey])
+  @@index([orderExternalId])
+}
+
+model Issue {
+  id         String    @id @default(cuid())
+  orderId    String?
+  channel    Channel?
+  externalId String?
+  code       String
+  severity   String
+  message    String
+  status     String    @default("open")
+  details    Json?
+  createdAt  DateTime  @default(now())
+  resolvedAt DateTime?
+  order      Order?    @relation(fields: [orderId], references: [id])
+
+  @@index([status, code])
+}
+
+model SyncState {
+  channel       Channel   @id
+  cursor        String    @default("")
+  lastSuccessAt DateTime?
+  lastError     String?
+}

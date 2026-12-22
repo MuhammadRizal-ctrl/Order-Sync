@@ -1,0 +1,107 @@
+[
+  {
+    "channel": "shopee",
+    "signature": "b803eb30eae98f3dc6ba9285088c05a64ed1a90c397bbc3a12b352bd86706a52",
+    "body": "{\"event_id\":\"s-evt-01\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1001\",\"status\":\"SHIPPED\",\"occurred_at\":\"2026-12-02T10:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "e62237d138dbccad9e67b29b51dacd0f9feb1332104f252f24e4bdd63aea8558",
+    "body": "{\"event_id\":\"s-evt-03\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1002\",\"status\":\"CANCELLED\",\"occurred_at\":\"2026-12-02T11:00:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "12c089c1fcb80a6e22b0b9ab83bb3044444c788eb1929c7fb6c924aedaaec037",
+    "body": "{\"event_id\":\"t-evt-01\",\"type\":\"order.status_changed\",\"order_id\":\"TT-2001\",\"status\":\"IN_TRANSIT\",\"occurred_at\":\"2026-12-02T09:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "9050e9bf85655c42f260c85bf07fbe63eed3a5d025fe43779a549b23d695426d",
+    "body": "{\"event_id\":\"s-evt-04\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1010\",\"status\":\"READY_TO_SHIP\",\"occurred_at\":\"2026-11-30T08:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "b803eb30eae98f3dc6ba9285088c05a64ed1a90c397bbc3a12b352bd86706a52",
+    "body": "{\"event_id\":\"s-evt-01\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1001\",\"status\":\"SHIPPED\",\"occurred_at\":\"2026-12-02T10:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "72043708395d7d943bff0b9a630a0408532a3bec718a2dd930360b422e4ea8ae",
+    "body": "{\"event_id\":\"s-evt-05\",\"type\":\"order.item_cancelled\",\"order_id\":\"SP-1005\",\"sku\":\"PAKET-SARAPAN\",\"quantity\":1,\"occurred_at\":\"2026-12-02T11:30:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "cba3a61f8c644a9a2292e6efb1ae9e82450e74194e2b55cc9fb81d620ffab3bd",
+    "body": "{\"event_id\":\"t-evt-02\",\"type\":\"order.status_changed\",\"order_id\":\"TT-2003\",\"status\":\"CANCELLED\",\"occurred_at\":\"2026-12-02T09:30:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "863d6107bf81a450068cd446b332259440428c1c290068db2932bd7c3f8b9e73",
+    "body": "{\"event_id\":\"s-evt-06\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1003\",\"status\":\"CANCELLED\",\"occurred_at\":\"2026-12-02T12:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "899c32545a10eed8669cc1da110027554f37bf9b2986c52a9ee0082c33a9dd77",
+    "body": "{\"event_id\":\"s-evt-07\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1003\",\"status\":\"READY_TO_SHIP\",\"occurred_at\":\"2026-12-02T12:05:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "b77251d8b3e7f07868306e12c8604806ecd12342897b864a0b596ae856635101",
+    "body": "{\"event_id\":\"t-evt-03\",\"type\":\"order.status_changed\",\"order_id\":\"TT-2004\",\"status\":\"AWAITING_SHIPMENT\",\"occurred_at\":\"2026-12-01T06:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "89df0bc9308bb0f67fff487c3edf5aa59d8fdfa83404222a299170c430173dac",
+    "body": "{\"event_id\":\"s-evt-08\",\"type\":\"order.returned\",\"order_id\":\"SP-1010\",\"items\":[{\"sku\":\"KOPI-250-ISI3\",\"quantity\":1,\"condition\":\"GOOD\"}],\"occurred_at\":\"2026-12-03T09:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "e99acf217aaf844354db5f547148da0490c4b4649975ac4346bb7bc6344d89f5",
+    "body": "{\"event_id\":\"s-evt-09\",\"type\":\"order.returned\",\"order_id\":\"SP-1010\",\"items\":[{\"sku\":\"KOPI-250-ISI3\",\"quantity\":3,\"condition\":\"DAMAGED\"}],\"occurred_at\":\"2026-12-03T09:10:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "25c55f51e5e7707ab3116548097706ee9c424552b201839f03fba4fc9e761629",
+    "body": "{\"event_id\":\"s-evt-10\",\"type\":\"order.returned\",\"order_id\":\"SP-1010\",\"items\":[{\"sku\":\"KOPI-250-ISI3\",\"quantity\":1,\"condition\":\"DAMAGED\"}],\"occurred_at\":\"2026-12-03T09:20:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "b1e04c6254df30c8c427144855250e4ed3eb0d813c92af1be9c339d1dce5109a",
+    "body": "{\"event_id\":\"t-evt-04\",\"type\":\"order.item_cancelled\",\"order_id\":\"TT-2002\",\"sku\":\"KERIPIK-PEDAS\",\"quantity\":1,\"occurred_at\":\"2026-12-02T10:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "8e112bf0cd8788208496e92d1d628050272b19dbd6e93ec4c3c97f37eaa1a76d",
+    "body": "{\"event_id\":\"s-evt-11\",\"type\":\"order.item_cancelled\",\"order_id\":\"SP-1001\",\"sku\":\"KOPI-250\",\"quantity\":1,\"occurred_at\":\"2026-12-03T10:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "8b104edbd5f0e9b1d7805245a758a1c88336e717039eaf928615b1386039429f",
+    "body": "{\"event_id\":\"s-evt-13\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1005\",\"status\":\"COMPLETED\",\"occurred_at\":\"2026-12-03T08:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "25c481f11256e2175039eee60b23d42e03870d3cdb84cbe8813402f8abb9931e",
+    "body": "{\"event_id\":\"s-evt-12\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1005\",\"status\":\"SHIPPED\",\"occurred_at\":\"2026-12-02T15:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "95e741c6fefbccc2270d2001d96948110d7b591def4a7fc43c605dab30bee227",
+    "body": "{\"event_id\":\"s-evt-02\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1006\",\"status\":\"CANCELLED\",\"occurred_at\":\"2026-12-03T13:00:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "e70ca6548fb14b1890a8b18ea5dee8ae8ad5d267da3d541ef4c3674c295f68d1",
+    "body": "{\"event_id\":\"t-evt-05\",\"type\":\"order.status_changed\",\"order_id\":\"TT-9999\",\"status\":\"IN_TRANSIT\",\"occurred_at\":\"2026-12-02T13:00:00+07:00\"}"
+  },
+  {
+    "channel": "tiktok",
+    "signature": "dd3a47afd003cd8e2cde33122dd1277502ebf17edadd2fff09739b2044e7d0f9",
+    "body": "{\"event_id\":\"t-evt-06\",\"type\":\"order.status_changed\",\"order_id\":\"TT-2005\",\"status\":\"CANCELLED\",\"occurred_at\":\"2026-12-03T11:00:00+07:00\"}"
+  },
+  {
+    "channel": "shopee",
+    "signature": "b1c0cfb212ca5b71bd78fdad896545e29226d2668c7a5c155c41edec70f8c403",
+    "body": "{\"event_id\":\"s-evt-14\",\"type\":\"order.status_changed\",\"order_id\":\"SP-1009\",\"status\":\"SHIPPED\",\"occurred_at\":\"2026-12-03T12:00:00+07:00\"}"
+  }
+]

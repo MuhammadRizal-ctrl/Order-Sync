@@ -1,0 +1,236 @@
+{
+  "warehouses": [
+    {
+      "code": "GDG-SBY",
+      "name": "Gudang Surabaya",
+      "priority": 2
+    },
+    {
+      "code": "GDG-TA",
+      "name": "Gudang Tulungagung",
+      "priority": 1
+    }
+  ],
+  "products": [
+    {
+      "sku": "SKU-KOP-01",
+      "name": "Kopi Arabika 250g"
+    },
+    {
+      "sku": "SKU-TEH-02",
+      "name": "Teh Hijau 100g"
+    },
+    {
+      "sku": "SKU-KPS-03",
+      "name": "Keripik Singkong Pedas"
+    },
+    {
+      "sku": "SKU-MAD-04",
+      "name": "Madu Hutan 500ml"
+    },
+    {
+      "sku": "SKU-GLA-05",
+      "name": "Gula Aren Bubuk 1kg"
+    }
+  ],
+  "lots": [
+    {
+      "lot_id": "L-KOP-01",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-KOP-01",
+      "expiry_date": "2027-03-31",
+      "unit_cost": 52000,
+      "on_hand": 6
+    },
+    {
+      "lot_id": "L-KOP-02",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-KOP-01",
+      "expiry_date": "2027-06-30",
+      "unit_cost": 55000,
+      "on_hand": 6
+    },
+    {
+      "lot_id": "L-KOP-03",
+      "warehouse": "GDG-SBY",
+      "sku": "SKU-KOP-01",
+      "expiry_date": "2027-05-31",
+      "unit_cost": 54000,
+      "on_hand": 8
+    },
+    {
+      "lot_id": "L-TEH-00",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-TEH-02",
+      "expiry_date": "2026-11-15",
+      "unit_cost": 22000,
+      "on_hand": 4
+    },
+    {
+      "lot_id": "L-TEH-01",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-TEH-02",
+      "expiry_date": "2027-01-31",
+      "unit_cost": 24000,
+      "on_hand": 5
+    },
+    {
+      "lot_id": "L-TEH-02",
+      "warehouse": "GDG-SBY",
+      "sku": "SKU-TEH-02",
+      "expiry_date": "2027-02-28",
+      "unit_cost": 25000,
+      "on_hand": 10
+    },
+    {
+      "lot_id": "L-KPS-01",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-KPS-03",
+      "expiry_date": "2027-01-15",
+      "unit_cost": 9000,
+      "on_hand": 3
+    },
+    {
+      "lot_id": "L-KPS-02",
+      "warehouse": "GDG-SBY",
+      "sku": "SKU-KPS-03",
+      "expiry_date": "2027-02-15",
+      "unit_cost": 9500,
+      "on_hand": 2
+    },
+    {
+      "lot_id": "L-MAD-01",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-MAD-04",
+      "expiry_date": "2028-01-31",
+      "unit_cost": 70000,
+      "on_hand": 4
+    },
+    {
+      "lot_id": "L-MAD-02",
+      "warehouse": "GDG-SBY",
+      "sku": "SKU-MAD-04",
+      "expiry_date": "2028-03-31",
+      "unit_cost": 72000,
+      "on_hand": 4
+    },
+    {
+      "lot_id": "L-GLA-01",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-GLA-05",
+      "expiry_date": "2027-08-31",
+      "unit_cost": 33000,
+      "on_hand": 4
+    },
+    {
+      "lot_id": "L-GLA-02",
+      "warehouse": "GDG-TA",
+      "sku": "SKU-GLA-05",
+      "expiry_date": "2027-04-30",
+      "unit_cost": 31000,
+      "on_hand": 3
+    },
+    {
+      "lot_id": "L-GLA-03",
+      "warehouse": "GDG-SBY",
+      "sku": "SKU-GLA-05",
+      "expiry_date": "2027-09-30",
+      "unit_cost": 34000,
+      "on_hand": 3
+    }
+  ],
+  "listings": [
+    {
+      "listing_sku": "KOPI-250",
+      "name": "Kopi Arabika 250g",
+      "components": [
+        {
+          "sku": "SKU-KOP-01",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "KOPI-250-ISI3",
+      "name": "Kopi Arabika 250g isi 3",
+      "components": [
+        {
+          "sku": "SKU-KOP-01",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "listing_sku": "TEH-100",
+      "name": "Teh Hijau 100g",
+      "components": [
+        {
+          "sku": "SKU-TEH-02",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "KERIPIK-PEDAS",
+      "name": "Keripik Singkong Pedas",
+      "components": [
+        {
+          "sku": "SKU-KPS-03",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "MADU-500",
+      "name": "Madu Hutan 500ml",
+      "components": [
+        {
+          "sku": "SKU-MAD-04",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "GULA-1KG",
+      "name": "Gula Aren Bubuk 1kg",
+      "components": [
+        {
+          "sku": "SKU-GLA-05",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "PAKET-SARAPAN",
+      "name": "Paket Sarapan",
+      "components": [
+        {
+          "sku": "SKU-KOP-01",
+          "qty": 1
+        },
+        {
+          "sku": "SKU-TEH-02",
+          "qty": 1
+        },
+        {
+          "sku": "SKU-GLA-05",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "listing_sku": "PAKET-NGEMIL",
+      "name": "Paket Ngemil",
+      "components": [
+        {
+          "sku": "SKU-KPS-03",
+          "qty": 2
+        },
+        {
+          "sku": "SKU-MAD-04",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}

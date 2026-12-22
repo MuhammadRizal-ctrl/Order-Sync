@@ -1,0 +1,300 @@
+[
+  {
+    "more": true,
+    "next_cursor": "2",
+    "order_list": [
+      {
+        "order_sn": "SP-1001",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "andi.saputra",
+        "create_time": 1796086200,
+        "update_time": 1796086800,
+        "item_list": [
+          {
+            "item_sku": "KOPI-250",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 85000
+          },
+          {
+            "item_sku": "TEH-100",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 45000
+          }
+        ],
+        "total_amount": 215000
+      },
+      {
+        "order_sn": "SP-1002",
+        "order_status": "UNPAID",
+        "buyer_username": "bunga.maharani",
+        "create_time": 1796087100,
+        "update_time": 1796087400,
+        "item_list": [
+          {
+            "item_sku": "MADU-500",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 120000
+          }
+        ],
+        "total_amount": 120000
+      },
+      {
+        "order_sn": "SP-1003",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "citra.lestari",
+        "create_time": 1796087700,
+        "update_time": 1796088000,
+        "item_list": [
+          {
+            "item_sku": "KERIPIK-PEDAS",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 18000
+          }
+        ],
+        "total_amount": 54000
+      },
+      {
+        "order_sn": "SP-1004",
+        "order_status": "SHIPPED",
+        "buyer_username": "dedi.kurniawan",
+        "create_time": 1796088300,
+        "update_time": 1796088600,
+        "item_list": [
+          {
+            "item_sku": "GULA-1KG",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 60000
+          }
+        ],
+        "total_amount": 180000
+      },
+      {
+        "order_sn": "SP-1005",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "eka.wulandari",
+        "create_time": 1796084400,
+        "update_time": 1796101200,
+        "item_list": [
+          {
+            "item_sku": "PAKET-SARAPAN",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 180000
+          }
+        ],
+        "total_amount": 360000
+      }
+    ]
+  },
+  {
+    "more": true,
+    "next_cursor": "3",
+    "order_list": [
+      {
+        "order_sn": "SP-1003",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "citra.lestari",
+        "create_time": 1796087700,
+        "update_time": 1796088000,
+        "item_list": [
+          {
+            "item_sku": "KERIPIK-PEDAS",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 18000
+          }
+        ],
+        "total_amount": 54000
+      },
+      {
+        "order_sn": "SP-1006",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "fajar.nugroho",
+        "create_time": 1796090100,
+        "update_time": 1796090400,
+        "item_list": [
+          {
+            "item_sku": "PAKET-NGEMIL",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 150000
+          }
+        ],
+        "total_amount": 300000
+      },
+      {
+        "order_sn": "SP-1007",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "gita.permata",
+        "create_time": 1796090700,
+        "update_time": 1796091000,
+        "item_list": [
+          {
+            "item_sku": "SKU-XXX-99",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 10000
+          }
+        ],
+        "total_amount": 10000
+      },
+      {
+        "order_sn": "SP-1008",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "hendra.wijaya",
+        "create_time": 1796091300,
+        "update_time": 1796091600,
+        "item_list": [
+          {
+            "item_sku": "KOPI-250",
+            "model_quantity_purchased": 0,
+            "model_discounted_price": 85000
+          }
+        ],
+        "total_amount": 0
+      },
+      {
+        "order_sn": "SP-1009",
+        "order_status": "CANCELLED",
+        "buyer_username": "indah.sari",
+        "create_time": 1796091900,
+        "update_time": 1796092200,
+        "item_list": [
+          {
+            "item_sku": "MADU-500",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 120000
+          }
+        ],
+        "total_amount": 240000
+      },
+      {
+        "order_sn": "SP-1010",
+        "order_status": "COMPLETED",
+        "buyer_username": "joko.prasetyo",
+        "create_time": 1796094600,
+        "update_time": 1796112000,
+        "item_list": [
+          {
+            "item_sku": "KOPI-250-ISI3",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 240000
+          }
+        ],
+        "total_amount": 720000
+      }
+    ]
+  },
+  {
+    "more": false,
+    "next_cursor": "",
+    "order_list": [
+      {
+        "order_sn": "SP-1002",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "bunga.maharani",
+        "create_time": 1796087100,
+        "update_time": 1796094000,
+        "item_list": [
+          {
+            "item_sku": "MADU-500",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 120000
+          }
+        ],
+        "total_amount": 120000
+      },
+      {
+        "order_sn": "SP-1005",
+        "order_status": "UNPAID",
+        "buyer_username": "eka.wulandari",
+        "create_time": 1796084400,
+        "update_time": 1796085000,
+        "item_list": [
+          {
+            "item_sku": "PAKET-SARAPAN",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 180000
+          }
+        ],
+        "total_amount": 360000
+      },
+      {
+        "order_sn": "SP-1004",
+        "order_status": "CANCELLED",
+        "buyer_username": "dedi.kurniawan",
+        "create_time": 1796088300,
+        "update_time": 1796176800,
+        "item_list": [
+          {
+            "item_sku": "GULA-1KG",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 60000
+          }
+        ],
+        "total_amount": 180000
+      },
+      {
+        "order_sn": "SP-1001",
+        "order_status": "UNPAID",
+        "buyer_username": "andi.saputra",
+        "create_time": 1796086200,
+        "update_time": 1796122800,
+        "item_list": [
+          {
+            "item_sku": "KOPI-250",
+            "model_quantity_purchased": 2,
+            "model_discounted_price": 85000
+          },
+          {
+            "item_sku": "TEH-100",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 45000
+          }
+        ],
+        "total_amount": 215000
+      },
+      {
+        "order_sn": "SP-1011",
+        "order_status": "READY_TO_SHIP",
+        "buyer_username": "kartika.dewi",
+        "create_time": 1796115600,
+        "update_time": 1796115900,
+        "item_list": [
+          {
+            "item_sku": "MADU-500",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 120000
+          }
+        ],
+        "total_amount": 100000
+      },
+      {
+        "order_sn": "SP-1012",
+        "order_status": "SHIPPED",
+        "buyer_username": "lukman.hakim",
+        "create_time": 1796116800,
+        "update_time": 1796117400,
+        "item_list": [
+          {
+            "item_sku": "KERIPIK-PEDAS",
+            "model_quantity_purchased": 3,
+            "model_discounted_price": 18000
+          }
+        ],
+        "total_amount": 54000
+      },
+      {
+        "order_sn": "SP-1013",
+        "order_status": "RETRY_SHIP",
+        "buyer_username": "maya.anggraini",
+        "create_time": 1796118000,
+        "update_time": 1796118300,
+        "item_list": [
+          {
+            "item_sku": "TEH-100",
+            "model_quantity_purchased": 1,
+            "model_discounted_price": 45000
+          }
+        ],
+        "total_amount": 45000
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ordersync
+      POSTGRES_PASSWORD: ordersync
+      POSTGRES_DB: ordersync
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ordersync -d ordersync"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mock:
+    build:
+      context: .
+      dockerfile: apps/mock-marketplaces/Dockerfile
+    environment:
+      MOCK_PORT: "4010"
+    ports:
+      - "4010:4010"
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://ordersync:ordersync@postgres:5432/ordersync?schema=public
+      JWT_SECRET: ordersync-dev-secret
+      PORT: "3000"
+      SHOPEE_BASE_URL: http://mock:4010/shopee
+      TIKTOK_BASE_URL: http://mock:4010/tiktok
+      SHOPEE_WEBHOOK_SECRET: tes-ramajaya-shopee-2026
+      TIKTOK_WEBHOOK_SECRET: tes-ramajaya-tiktok-2026
+      CORS_ORIGIN: http://localhost:5173,http://localhost:8080
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mock:
+        condition: service_started
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

@@ -1,0 +1,269 @@
+[
+  {
+    "data": {
+      "orders": [
+        {
+          "id": "TT-2001",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Nanda Pratama",
+          "create_time": "2026-12-01T02:00:00Z",
+          "update_time": "2026-12-01T02:10:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KOPI-250",
+              "quantity": 1,
+              "sale_price": "85000"
+            },
+            {
+              "seller_sku": "TEH-100",
+              "quantity": 1,
+              "sale_price": "45000"
+            },
+            {
+              "seller_sku": "TEH-100",
+              "quantity": 1,
+              "sale_price": "45000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "175000"
+          }
+        },
+        {
+          "id": "TT-2002",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Oktavia Ramadhani",
+          "create_time": "2026-12-01T02:20:00Z",
+          "update_time": "2026-12-01T02:30:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KERIPIK-PEDAS",
+              "quantity": 1,
+              "sale_price": "18000"
+            },
+            {
+              "seller_sku": "KERIPIK-PEDAS",
+              "quantity": 1,
+              "sale_price": "18000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "36000"
+          }
+        },
+        {
+          "id": "TT-2003",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Putra Mahendra",
+          "create_time": "2026-12-01T02:40:00Z",
+          "update_time": "2026-12-01T02:50:00Z",
+          "line_items": [
+            {
+              "seller_sku": "PAKET-NGEMIL",
+              "quantity": 1,
+              "sale_price": "150000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "150000"
+          }
+        },
+        {
+          "id": "TT-2004",
+          "status": "IN_TRANSIT",
+          "recipient_name": "Qori Azzahra",
+          "create_time": "2026-12-01T03:00:00Z",
+          "update_time": "2026-12-01T13:00:00Z",
+          "line_items": [
+            {
+              "seller_sku": "GULA-1KG",
+              "quantity": 4,
+              "sale_price": "60000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "240000"
+          }
+        },
+        {
+          "id": "TT-2005",
+          "status": "DELIVERED",
+          "recipient_name": "Rudi Hartono",
+          "create_time": "2026-12-01T03:30:00Z",
+          "update_time": "2026-12-02T07:00:00Z",
+          "line_items": [
+            {
+              "seller_sku": "MADU-500",
+              "quantity": 2,
+              "sale_price": "120000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "240000"
+          }
+        }
+      ],
+      "next_page_token": "tt-page-2"
+    }
+  },
+  {
+    "data": {
+      "orders": [
+        {
+          "id": "TT-2001",
+          "status": "UNPAID",
+          "recipient_name": "Nanda Pratama",
+          "create_time": "2026-12-01T02:00:00Z",
+          "update_time": "2026-12-01T02:02:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KOPI-250",
+              "quantity": 1,
+              "sale_price": "85000"
+            },
+            {
+              "seller_sku": "TEH-100",
+              "quantity": 1,
+              "sale_price": "45000"
+            },
+            {
+              "seller_sku": "TEH-100",
+              "quantity": 1,
+              "sale_price": "45000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "175000"
+          }
+        },
+        {
+          "id": "TT-2006",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Sinta Oktaviani",
+          "create_time": "2026-12-02T01:00:00Z",
+          "update_time": "2026-12-02T01:10:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KOPI-250-ISI3",
+              "quantity": 4,
+              "sale_price": "240000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "960000"
+          }
+        },
+        {
+          "id": "TT-2007",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Taufik Hidayat",
+          "create_time": "2026-12-02T01:20:00Z",
+          "update_time": "2026-12-02T01:30:00Z",
+          "line_items": [
+            {
+              "seller_sku": "PAKET-SARAPAN",
+              "quantity": 2,
+              "sale_price": "180000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "360000"
+          }
+        },
+        {
+          "id": "TT-2008",
+          "status": "AWAITING_SHIPMENT",
+          "recipient_name": "Umi Kalsum",
+          "create_time": "2026-12-02T01:40:00Z",
+          "update_time": "2026-12-02T01:50:00Z",
+          "line_items": [],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "0"
+          }
+        },
+        {
+          "id": "TT-2009",
+          "status": "UNPAID",
+          "recipient_name": "Vino Bastian",
+          "create_time": "2026-12-02T02:00:00Z",
+          "update_time": "2026-12-02T02:05:00Z",
+          "line_items": [
+            {
+              "seller_sku": "TEH-100",
+              "quantity": 1,
+              "sale_price": "45000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "45000"
+          }
+        },
+        {
+          "id": "TT-2010",
+          "status": "CANCELLED",
+          "recipient_name": "Wulan Guritno",
+          "create_time": "2026-12-02T02:10:00Z",
+          "update_time": "2026-12-02T02:20:00Z",
+          "line_items": [
+            {
+              "seller_sku": "GULA-1KG",
+              "quantity": 2,
+              "sale_price": "60000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "120000"
+          }
+        },
+        {
+          "id": "TT-2011",
+          "status": "IN_TRANSIT",
+          "recipient_name": "Yoga Pratama",
+          "create_time": "2026-12-02T02:30:00Z",
+          "update_time": "2026-12-02T02:40:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KOPI-250",
+              "quantity": 3,
+              "sale_price": "85000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "255000"
+          }
+        },
+        {
+          "id": "TT-2006",
+          "status": "CANCELLED",
+          "recipient_name": "Sinta Oktaviani",
+          "create_time": "2026-12-02T01:00:00Z",
+          "update_time": "2026-12-02T09:00:00Z",
+          "line_items": [
+            {
+              "seller_sku": "KOPI-250-ISI3",
+              "quantity": 4,
+              "sale_price": "240000"
+            }
+          ],
+          "payment": {
+            "currency": "IDR",
+            "total_amount": "960000"
+          }
+        }
+      ],
+      "next_page_token": ""
+    }
+  }
+]
