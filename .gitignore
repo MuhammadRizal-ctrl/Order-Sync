@@ -9,3 +9,5 @@ coverage
 apps/web/dist
 apps/api/generated
 .turbo
+docs/source/node_modules
+docs/preview
